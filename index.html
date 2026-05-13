@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description"
+        content="BÉTONIX CONSTRUCTIONS – Génie civil, infrastructures, travaux publics, bâtiments, routes et ouvrages hydrauliques au Bénin et en Afrique de l'Ouest.">
+    <meta name="keywords"
+        content="génie civil, BTP, infrastructures, construction, routes, ouvrages hydrauliques, bâtiments, Bénin, Afrique">
+    <meta name="author" content="BÉTONIX CONSTRUCTIONS">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#0A1A1A">
+    <link rel="canonical" href="https://betonix-constructions.com">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="BÉTONIX CONSTRUCTIONS – Bâtir l’avenir durablement">
+    <meta property="og:description" content="Expert en génie civil et infrastructures en Afrique de l'Ouest.">
+    <meta property="og:image" content="https://betonix-constructions.com/assets/images/og-image.jpg">
+    <meta property="og:url" content="https://betonix-constructions.com">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <title>BÉTONIX CONSTRUCTIONS | Génie Civil & Infrastructures | Bénin</title>
+
+    <!-- Données structurées Schema.org -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "BÉTONIX CONSTRUCTIONS",
+        "image": "https://betonix-constructions.com/assets/images/og-image.jpg",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Quartier Fidjrossè",
+            "addressLocality": "Cotonou",
+            "addressCountry": "BJ"
+        },
+        "telephone": "+2290190000000",
+        "url": "https://betonix-constructions.com",
+        "openingHours": "Mo-Fr 08:00-17:00",
+        "sameAs": [
+            "https://www.linkedin.com/company/betonix",
+            "https://www.facebook.com/betonix"
+        ]
+    }
+    </script>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="icon" type="image/x-icon" href="assets/favicon/favicon.ico">
+    <link rel="apple-touch-icon" href="assets/favicon/apple-touch-icon.png">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="preloader" id="preloader" aria-hidden="true">
+        <div class="preloader-content">
+            <div class="preloader-logo">BÉTONIX</div>
+            <div class="preloader-bar">
+                <div class="preloader-progress"></div>
+            </div>
+            <div class="preloader-text">Chargement en cours</div>
+        </div>
+    </div>
+
+    <!-- Curseur personnalisé (desktop uniquement) -->
+    <div class="custom-cursor" aria-hidden="true"></div>
+    <div class="custom-cursor-dot" aria-hidden="true"></div>
+
+    <nav class="navbar" id="navbar" role="navigation" aria-label="Navigation principale">
+        <div class="container nav-container">
+            <div class="logo"><a href="#accueil"><span class="logo-main">BÉTONIX</span><span
+                        class="logo-sub">CONSTRUCTIONS</span></a></div>
+            <div class="nav-links" id="navLinks" role="menubar" aria-label="Menu principal">
+                <a href="#accueil" class="nav-link" role="menuitem">Accueil</a>
+                <a href="#services" class="nav-link" role="menuitem">Services</a>
+                <a href="#projets" class="nav-link" role="menuitem">Projets</a>
+                <a href="#a-propos" class="nav-link" role="menuitem">À propos</a>
+                <a href="#contact" class="nav-link" role="menuitem">Contact</a>
+            </div>
+            <div class="nav-cta"><a href="#contact" class="btn-nav" role="menuitem">Devis gratuit</a></div>
+            <button class="menu-toggle" id="menuToggle" aria-label="Menu" aria-expanded="false"
+                aria-controls="navLinks">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <main>
+        <section id="accueil" class="hero" aria-label="Accueil">
+            <div class="hero-overlay"></div>
+            <div class="hero-bg-video">
+                <video autoplay muted loop playsinline poster="assets/images/hero-bg-fallback.jpg" aria-hidden="true">
+                    <source src="assets/videos/hero-construction.mp4" type="video/mp4">
+                    <source
+                        src="https://assets.mixkit.co/videos/preview/mixkit-heavy-equipment-moving-earth-at-a-construction-site-32899-large.mp4"
+                        type="video/mp4">
+                </video>
+            </div>
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="hero-badge">Depuis 2018 • Leader en Afrique de l'Ouest</div>
+                    <h1 class="hero-title">Construire l'avenir<span class="hero-title-accent">du génie civil</span></h1>
+                    <p class="hero-desc">BÉTONIX CONSTRUCTIONS est une entreprise de référence en génie civil,
+                        infrastructures et travaux publics. Avec +45 experts et un parc d'équipements modernes, nous
+                        façonnons les infrastructures du Bénin et de l'Afrique de l'Ouest.</p>
+                    <div class="hero-buttons">
+                        <a href="#projets" class="btn-primary">Nos réalisations <i class="fas fa-arrow-right"></i></a>
+                        <a href="#contact" class="btn-outline-light">Demander un devis</a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="hero-stat"><span class="stat-number" data-target="7">0</span><span
+                                class="stat-label">années d'expertise</span></div>
+                        <div class="hero-stat"><span class="stat-number" data-target="45">0</span><span
+                                class="stat-label">collaborateurs</span></div>
+                        <div class="hero-stat"><span class="stat-number" data-target="50">0</span><span
+                                class="stat-label">projets réalisés</span></div>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator" aria-hidden="true"><span>Scroll</span><i class="fas fa-arrow-down"></i></div>
+        </section>
+
+        <section class="stats-section" aria-label="Nos chiffres clés">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-card"><i class="fas fa-calendar-alt" aria-hidden="true"></i>
+                        <div class="stat-number large" data-target="7">0</div>
+                        <div class="stat-label">Années d'expérience</div>
+                    </div>
+                    <div class="stat-card"><i class="fas fa-project-diagram" aria-hidden="true"></i>
+                        <div class="stat-number large" data-target="85">0</div>
+                        <div class="stat-label">Projets livrés</div>
+                    </div>
+                    <div class="stat-card"><i class="fas fa-users" aria-hidden="true"></i>
+                        <div class="stat-number large" data-target="45">0</div>
+                        <div class="stat-label">Experts</div>
+                    </div>
+                    <div class="stat-card"><i class="fas fa-globe-africa" aria-hidden="true"></i>
+                        <div class="stat-number large" data-target="4">0</div>
+                        <div class="stat-label">Pays couverts</div>
+                    </div>
+                    <div class="stat-card"><i class="fas fa-road" aria-hidden="true"></i>
+                        <div class="stat-number large" data-target="120">0</div>
+                        <div class="stat-label">Km de routes</div>
+                    </div>
+                    <div class="stat-card"><i class="fas fa-tractor" aria-hidden="true"></i>
+                        <div class="stat-number large" data-target="35">0</div>
+                        <div class="stat-label">Engins lourds</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="services" aria-label="Nos services">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Nos expertises</span>
+                    <h2 class="section-title">Des solutions complètes <span class="title-accent">en génie civil</span>
+                    </h2>
+                    <p class="section-desc">Nous offrons des services intégrés, de l'étude à la livraison, pour des
+                        infrastructures durables et innovantes.</p>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fas fa-road" aria-hidden="true"></i></div>
+                        <h3>Travaux routiers</h3>
+                        <p>Construction et réhabilitation de routes, autoroutes, voiries urbaines et bitumage de qualité
+                            supérieure.</p>
+                        <div class="service-hover-bg"></div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fas fa-building" aria-hidden="true"></i></div>
+                        <h3>Bâtiments</h3>
+                        <p>Complexes administratifs, établissements scolaires, bâtiments publics et infrastructures
+                            commerciales.</p>
+                        <div class="service-hover-bg"></div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fas fa-water" aria-hidden="true"></i></div>
+                        <h3>Ouvrages hydrauliques</h3>
+                        <p>Barrages, systèmes de drainage, réseaux d'assainissement et lutte contre les inondations.</p>
+                        <div class="service-hover-bg"></div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fas fa-bridge" aria-hidden="true"></i></div>
+                        <h3>Ponts & Dalots</h3>
+                        <p>Conception et réalisation d'ouvrages d'art robustes pour désenclaver les territoires.</p>
+                        <div class="service-hover-bg"></div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fas fa-draw-polygon" aria-hidden="true"></i></div>
+                        <h3>Terrassement</h3>
+                        <p>Nivellement, excavation, préparation de sites industriels et résidentiels.</p>
+                        <div class="service-hover-bg"></div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fas fa-file-alt" aria-hidden="true"></i></div>
+                        <h3>Études techniques</h3>
+                        <p>Topographie, géotechnique, études d'impact et conception détaillée.</p>
+                        <div class="service-hover-bg"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projets" class="projects" aria-label="Nos projets">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Nos réalisations</span>
+                    <h2 class="section-title">Projets <span class="title-accent">emblématiques</span></h2>
+                    <p class="section-desc">Des infrastructures qui transforment les territoires.</p>
+                </div>
+                <div class="projects-filters" role="group" aria-label="Filtrer par catégorie">
+                    <button class="filter-btn active" data-filter="all" aria-pressed="true">Tous</button>
+                    <button class="filter-btn" data-filter="routes" aria-pressed="false">Routes</button>
+                    <button class="filter-btn" data-filter="buildings" aria-pressed="false">Bâtiments</button>
+                    <button class="filter-btn" data-filter="hydraulics" aria-pressed="false">Hydraulique</button>
+                </div>
+                <div class="projects-grid">
+                    <!-- Projet 1 : Route Akassato–Ouidah -->
+                    <div class="project-card" data-category="routes">
+                        <div class="project-image"><img src="assets/images/projets/route-akassato.jpg"
+                                alt="Route Akassato–Ouidah" loading="lazy">
+                            <div class="project-overlay">
+                                <div class="project-info">
+                                    <h3>Route Akassato–Ouidah</h3>
+                                    <p>Réhabilitation de 12 km de chaussée</p><span class="project-date">Durée : 10
+                                        mois</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Projet 2 : Complexe scolaire moderne -->
+                    <div class="project-card" data-category="buildings">
+                        <div class="project-image"><img src="assets/images/projets/complexe-scolaire.jpg"
+                                alt="Complexe scolaire moderne" loading="lazy">
+                            <div class="project-overlay">
+                                <div class="project-info">
+                                    <h3>Complexe scolaire moderne</h3>
+                                    <p>18 salles de classe, bibliothèque, laboratoire</p><span
+                                        class="project-date">Livré en 2024</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Projet 3 : Réseau drainage urbain -->
+                    <div class="project-card" data-category="hydraulics">
+                        <div class="project-image"><img src="assets/images/projets/drainage-urbain.jpg"
+                                alt="Réseau drainage urbain" loading="lazy">
+                            <div class="project-overlay">
+                                <div class="project-info">
+                                    <h3>Réseau drainage urbain</h3>
+                                    <p>Caniveaux béton armé, 4 km</p><span class="project-date">Protection
+                                        anti-inondation</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Projet 4 : Voirie urbaine Cotonou -->
+                    <div class="project-card" data-category="routes">
+                        <div class="project-image"><img src="assets/images/projets/voirie-cotonou.jpg"
+                                alt="Voirie urbaine Cotonou" loading="lazy">
+                            <div class="project-overlay">
+                                <div class="project-info">
+                                    <h3>Voirie urbaine Cotonou</h3>
+                                    <p>Aménagement de 8 km de voiries</p><span class="project-date">Zone
+                                        Fidjrossè</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Projet 5 : Siège social BCEAO -->
+                    <div class="project-card" data-category="buildings">
+                        <div class="project-image"><img src="assets/images/projets/siege-bceao.jpg"
+                                alt="Bâtiment administratif BCEAO" loading="lazy">
+                            <div class="project-overlay">
+                                <div class="project-info">
+                                    <h3>Siège social BCEAO</h3>
+                                    <p>Construction d'un immeuble R+5</p><span class="project-date">Cotonou</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Projet 6 : Pont sur le fleuve Mono -->
+                    <div class="project-card" data-category="hydraulics">
+                        <div class="project-image"><img src="assets/images/projets/pont-mono.jpg"
+                                alt="Pont sur le fleuve Mono" loading="lazy">
+                            <div class="project-overlay">
+                                <div class="project-info">
+                                    <h3>Pont sur le fleuve Mono</h3>
+                                    <p>Ouvrage d'art de 120 mètres</p><span class="project-date">Liaison
+                                        Bénin-Togo</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="a-propos" class="about" aria-label="À propos de BÉTONIX">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-content">
+                        <span class="section-tag">Qui sommes-nous</span>
+                        <h2 class="section-title">Une expertise <span class="title-accent">au service du
+                                développement</span></h2>
+                        <p class="about-text">Depuis 2018, BÉTONIX CONSTRUCTIONS s'impose comme un acteur majeur du
+                            génie civil au Bénin et en Afrique de l'Ouest. Notre engagement : livrer des infrastructures
+                            durables, innovantes et respectueuses des normes internationales.</p>
+                        <div class="about-features">
+                            <div class="about-feature"><i class="fas fa-check-circle" aria-hidden="true"></i>
+                                <div>
+                                    <h4>Qualité certifiée</h4>
+                                    <p>Normes ISO, respect des délais, sécurité optimale.</p>
+                                </div>
+                            </div>
+                            <div class="about-feature"><i class="fas fa-check-circle" aria-hidden="true"></i>
+                                <div>
+                                    <h4>Équipements modernes</h4>
+                                    <p>Parc de 35+ engins lourds, centrale à béton mobile.</p>
+                                </div>
+                            </div>
+                            <div class="about-feature"><i class="fas fa-check-circle" aria-hidden="true"></i>
+                                <div>
+                                    <h4>Innovation durable</h4>
+                                    <p>Matériaux écologiques, développement durable.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="about-stats">
+                            <div class="about-stat"><span class="stat-number" data-target="100">0</span><span>Milliards
+                                    FCFA<br>de projets</span></div>
+                            <div class="about-stat"><span class="stat-number"
+                                    data-target="98">0</span><span>Satisfaction<br>client</span></div>
+                        </div>
+                    </div>
+                    <div class="about-image">
+                        <img src="assets/images/about/chantier-betonix.jpg" alt="Chantier BÉTONIX" loading="lazy">
+                        <div class="about-experience"><span>7+</span>
+                            <p>Années d'innovation</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="why-us" aria-label="Pourquoi nous choisir">
+            <div class="container">
+                <div class="why-us-grid">
+                    <div class="why-us-card"><i class="fas fa-chart-line" aria-hidden="true"></i>
+                        <h3>Innovation</h3>
+                        <p>Technologies avancées et méthodes constructives modernes.</p>
+                    </div>
+                    <div class="why-us-card"><i class="fas fa-hard-hat" aria-hidden="true"></i>
+                        <h3>Sécurité</h3>
+                        <p>Exigence zéro accident, formation continue.</p>
+                    </div>
+                    <div class="why-us-card"><i class="fas fa-clock" aria-hidden="true"></i>
+                        <h3>Respect des délais</h3>
+                        <p>Taux de livraison à temps > 95%.</p>
+                    </div>
+                    <div class="why-us-card"><i class="fas fa-handshake" aria-hidden="true"></i>
+                        <h3>Engagement durable</h3>
+                        <p>Développement des communautés locales.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="testimonials" aria-roledescription="carrousel" aria-label="Témoignages de nos partenaires">
+            <div class="container">
+                <div class="section-header"><span class="section-tag">Ils nous font confiance</span>
+                    <h2 class="section-title">Ce que disent <span class="title-accent">nos partenaires</span></h2>
+                </div>
+                <div class="testimonials-slider" id="testimonialSlider">
+                    <div class="testimonial-card active" role="group" aria-roledescription="slide"
+                        aria-label="Témoignage de M. K. ADJOVI, Directeur Général, Groupe ADJOVI">
+                        <div class="testimonial-content"><i class="fas fa-quote-left" aria-hidden="true"></i>
+                            <p>Un partenaire fiable, professionnel et toujours à l'écoute. Les infrastructures livrées
+                                sont de très grande qualité.</p>
+                            <div class="testimonial-author"><strong>M. K. ADJOVI</strong><span>Directeur Général, Groupe
+                                    ADJOVI</span></div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card" role="group" aria-roledescription="slide"
+                        aria-label="Témoignage de Mme S. AMOUSSOU, Ministère des Infrastructures">
+                        <div class="testimonial-content"><i class="fas fa-quote-left" aria-hidden="true"></i>
+                            <p>Le respect des délais et la qualité des finitions font de BÉTONIX un partenaire de choix
+                                pour les grands projets.</p>
+                            <div class="testimonial-author"><strong>Mme S. AMOUSSOU</strong><span>Ministère des
+                                    Infrastructures</span></div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card" role="group" aria-roledescription="slide"
+                        aria-label="Témoignage de M. J. HOUNKPATIN, Président, Fédération BTP Bénin">
+                        <div class="testimonial-content"><i class="fas fa-quote-left" aria-hidden="true"></i>
+                            <p>Une entreprise moderne, bien équipée, avec une véritable culture de l'innovation et de la
+                                sécurité.</p>
+                            <div class="testimonial-author"><strong>M. J. HOUNKPATIN</strong><span>Président, Fédération
+                                    BTP Bénin</span></div>
+                        </div>
+                    </div>
+                    <div class="testimonial-nav">
+                        <button class="prev-testimonial" aria-label="Témoignage précédent"><i
+                                class="fas fa-chevron-left"></i></button>
+                        <div class="testimonial-dots" role="tablist" aria-label="Navigation des témoignages">
+                            <button class="dot active" role="tab" aria-selected="true"
+                                aria-label="Témoignage 1"></button>
+                            <button class="dot" role="tab" aria-selected="false" aria-label="Témoignage 2"></button>
+                            <button class="dot" role="tab" aria-selected="false" aria-label="Témoignage 3"></button>
+                        </div>
+                        <button class="next-testimonial" aria-label="Témoignage suivant"><i
+                                class="fas fa-chevron-right"></i></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="partners" aria-label="Nos certifications et partenaires">
+            <div class="container">
+                <div class="section-header"><span class="section-tag">Certifications & Partenariats</span>
+                    <h2 class="section-title">Reconnus par les <span class="title-accent">meilleurs</span></h2>
+                </div>
+                <div class="partners-grid">
+                    <div class="partner-logo">ISO 9001</div>
+                    <div class="partner-logo">QUALIBAT</div>
+                    <div class="partner-logo">BTP Bénin</div>
+                    <div class="partner-logo">FMI</div>
+                    <div class="partner-logo">BAD</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact" aria-label="Contact">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <span class="section-tag">Contactez-nous</span>
+                        <h2 class="section-title">Construisons <span class="title-accent">votre projet</span></h2>
+                        <p>Notre équipe est à votre disposition pour discuter de vos besoins en infrastructures.</p>
+                        <div class="contact-details">
+                            <div class="contact-item"><i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                                <div><strong>Siège social</strong>
+                                    <p>Quartier Fidjrossè, Cotonou - Bénin</p>
+                                </div>
+                            </div>
+                            <div class="contact-item"><i class="fas fa-phone-alt" aria-hidden="true"></i>
+                                <div><strong>Téléphone</strong>
+                                    <p>+229 01 90 00 00 00</p>
+                                </div>
+                            </div>
+                            <div class="contact-item"><i class="fas fa-envelope" aria-hidden="true"></i>
+                                <div><strong>Email</strong>
+                                    <p>contact@betonix-constructions.com</p>
+                                </div>
+                            </div>
+                            <div class="contact-item"><i class="fab fa-whatsapp" aria-hidden="true"></i>
+                                <div><strong>WhatsApp</strong>
+                                    <p>+229 01 90 00 00 00</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="social-links">
+                            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                    <div class="contact-form-container">
+                        <form class="contact-form" id="contactForm" novalidate>
+                            <!-- Champ anti-spam honeypot -->
+                            <div style="display:none;" aria-hidden="true">
+                                <label for="website">Website</label>
+                                <input type="text" name="website" id="website" tabindex="-1" autocomplete="off">
+                            </div>
+                            <div class="form-row">
+                                <div>
+                                    <label for="nom" class="sr-only">Nom complet</label>
+                                    <input type="text" id="nom" name="nom" placeholder="Nom complet" required
+                                        aria-required="true">
+                                    <div class="error-message" id="nom-error"></div>
+                                </div>
+                                <div>
+                                    <label for="email" class="sr-only">Email</label>
+                                    <input type="email" id="email" name="email" placeholder="Email" required
+                                        aria-required="true">
+                                    <div class="error-message" id="email-error"></div>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div>
+                                    <label for="telephone" class="sr-only">Téléphone</label>
+                                    <input type="tel" id="telephone" name="telephone" placeholder="Téléphone">
+                                    <div class="error-message" id="telephone-error"></div>
+                                </div>
+                                <div>
+                                    <label for="societe" class="sr-only">Société</label>
+                                    <input type="text" id="societe" name="societe" placeholder="Société">
+                                </div>
+                            </div>
+                            <div>
+                                <label for="message" class="sr-only">Votre projet</label>
+                                <textarea id="message" name="message" rows="5" placeholder="Décrivez votre projet..."
+                                    required aria-required="true"></textarea>
+                                <div class="error-message" id="message-error"></div>
+                            </div>
+                            <button type="submit" class="btn-primary">Envoyer la demande <i
+                                    class="fas fa-paper-plane"></i></button>
+                            <div id="form-message" role="alert" aria-live="assertive"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer" role="contentinfo" aria-label="Pied de page">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>BÉTONIX CONSTRUCTIONS</h3>
+                    <p>Construire durablement, bâtir l'avenir</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Liens rapides</h4>
+                    <ul>
+                        <li><a href="#accueil">Accueil</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#projets">Projets</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Nous contacter</h4>
+                    <p><i class="fas fa-phone" aria-hidden="true"></i> +229 01 90 00 00 00</p>
+                    <p><i class="fas fa-envelope" aria-hidden="true"></i> contact@betonix-constructions.com</p>
+                    <p><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Cotonou, Bénin</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 BÉTONIX CONSTRUCTIONS - Tous droits réservés. SARL au capital de 100M FCFA.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
